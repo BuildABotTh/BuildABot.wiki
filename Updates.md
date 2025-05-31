@@ -6,10 +6,10 @@
 ### Target release date is the end of Q4 2025 _(Delays are expected) _
 
 ## Current status:
-Robot V0.13 - Designing and producing custom PCBs, finalizing mechanical designs 
-Controller V0.02 - Testing design with physical prototype
-Field V0.1 - Basic layout complete, awaiting start of trial production
-Game elements V0.0 - Material testing
+- Robot V0.13 - Designing and producing custom PCBs, finalizing mechanical designs 
+- Controller V0.02 - Testing design with physical prototype
+- Field V0.1 - Basic layout complete, awaiting start of trial production
+- Game elements V0.0 - Material testing
 
 ## Product roadmap:
 - Pilot testing with engineering prototypes of robots - Q3 2025
@@ -17,7 +17,8 @@ Game elements V0.0 - Material testing
 - Small-scale in-house production of field and game elements - Q4.5 2025
 - **Target robot initial release date - December 2025**
 - Pilot testing and small-scale in-house production of controllers - Q1 2026
-- Development of other modules and robot upgrade paths - Q2 2026
+- Development of programming interface for more advanced users - Q2/3 - 2026
+- Development of other modules and robot upgrade paths - Q4 2026
 
 ## Current updates and progress:
   • Working on a custom PCB for the robot (In progress)
