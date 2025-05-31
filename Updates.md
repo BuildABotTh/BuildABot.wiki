@@ -21,9 +21,9 @@
 - Development of other modules and robot upgrade paths - Q4 2026
 
 ## Current updates and progress:
-  • Working on a custom PCB for the robot (In progress)
-  • Wiring diagram for the robot (Basic diagram - Completed, Awaiting custom PCB)
-  • Manufacturing basic working prototype (Awaiting custom PCB)
+- Working on a custom PCB for the robot (In progress)
+- Wiring diagram for the robot (Basic diagram - Completed, Awaiting custom PCB)
+- Manufacturing basic working prototype (Awaiting custom PCB)
 
 # Change logs
 
